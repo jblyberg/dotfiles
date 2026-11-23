@@ -40,6 +40,9 @@ binds {
     Mod+V repeat=false hotkey-overlay-title="Toggle Floating Window" { toggle-window-floating; }
     Mod+Shift+V repeat=false hotkey-overlay-title="Switch Focus: Floating/Tiling" { switch-focus-between-floating-and-tiling; }
 
+    Mod+Shift+X repeat=false hotkey-overlay-title="Set Dynamic Cast Window" { set-dynamic-cast-window; }
+    Mod+Shift+Z repeat=false hotkey-overlay-title="Set Dynamic Cast Window" { clear-dynamic-cast-target; }
+
     Print repeat=false hotkey-overlay-title="Screenshot Selection" { screenshot show-pointer=false; }
     Ctrl+Print repeat=false hotkey-overlay-title="Screenshot Screen" { screenshot-screen; }
     Alt+Print repeat=false hotkey-overlay-title="Screenshot Window" { screenshot-window; }
