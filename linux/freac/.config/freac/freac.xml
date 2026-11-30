@@ -2,9 +2,9 @@
 <ConfigFile>
  <configuration name="default">
   <section name="Settings">
-   <value name="LastOutputDirectory1">/home/jblyberg/Downloads/Audiobooks/done/</value>
+   <value name="LastOutputDirectory1">/home/jblyberg/Downloads/Audiobooks/auto-m4b/untagged/</value>
    <value name="Language">internal</value>
-   <value name="StartCount">11</value>
+   <value name="StartCount">12</value>
    <value name="WindowPosX">0</value>
    <value name="WindowPosY">0</value>
    <value name="WindowSizeX">694</value>
@@ -13,8 +13,8 @@
    <value name="WindowMaximized">0</value>
    <value name="ShowTips">0</value>
    <value name="NextTip">1</value>
-   <value name="LastSelectedOpenDir">/home/jblyberg/Downloads/Audiobooks</value>
-   <value name="LastSelectedSaveDir">/home/jblyberg/Downloads/Audiobooks/done</value>
+   <value name="LastSelectedOpenDir">/home/jblyberg/Downloads/Audiobooks/auto-m4b/recentlyadded/Tim Winton - Breath</value>
+   <value name="LastSelectedSaveDir">/home/jblyberg/Downloads/Audiobooks/auto-m4b/untagged</value>
    <value name="NotificationAvailable">1</value>
    <value name="EncodeToSingleFile">1</value>
    <value name="ShowTitleInfo">1</value>
@@ -23,9 +23,9 @@
    <value name="ActiveConfiguration">default</value>
    <value name="LastOutputDirectory5"/>
    <value name="LastOutputDirectory4"/>
-   <value name="LastOutputDirectory3"/>
-   <value name="LastOutputDirectory2">/home/jblyberg/Music/</value>
-   <value name="EncoderOutDir">/home/jblyberg/Downloads/Audiobooks/done/</value>
+   <value name="LastOutputDirectory3">/home/jblyberg/Music/</value>
+   <value name="LastOutputDirectory2">/home/jblyberg/Downloads/Audiobooks/done/</value>
+   <value name="EncoderOutDir">/home/jblyberg/Downloads/Audiobooks/auto-m4b/untagged/</value>
   </section>
   <section name="Tags">
    <value name="DefaultComment">fre:ac - free audio converter &lt;https://www.freac.org/&gt;</value>
@@ -34,7 +34,7 @@
    <value name="ActiveDrive">0</value>
   </section>
   <section name="Donate">
-   <value name="StartCount">11</value>
+   <value name="StartCount">12</value>
    <value name="ShowAgain">0</value>
   </section>
   <section name="Playlist">

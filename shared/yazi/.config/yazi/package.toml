@@ -58,5 +58,10 @@ use = "yazi-rs/plugins:piper"
 rev = "33dde28"
 hash = "d1e0499cae5f3aeb628c267616d4b682"
 
+[[plugin.deps]]
+use = "boydaihungst/mediainfo"
+rev = "f6e4760"
+hash = "45f41d67cf4a0b0943c590a9dfd67b85"
+
 [flavor]
 deps = []

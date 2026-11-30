@@ -106,6 +106,9 @@ prepend_preloaders = [
 
   # Audio
   { mime = "audio/*", run = "audio-preview" },
+
+  # Images
+  { mime = "image/*", run = "mediainfo" },
 ]
 
 prepend_previewers = [
@@ -115,6 +118,9 @@ prepend_previewers = [
   # Misc previewers
   { mime = "application/bittorrent", run = "torrent-preview" },
 
+  # Images
+  { mime = "image/*", run = "mediainfo" },
+
   # Office Documents
   # --- WORD DOCUMENTS (.docx / .doc) ---
   { mime = "application/vnd.openxmlformats-officedocument.wordprocessingml.document", run = 'piper -- pandoc -t markdown "$1"' },
@@ -123,7 +129,7 @@ prepend_previewers = [
   # --- EXCEL SPREADSHEETS (.xlsx / .xls) ---
   { mime = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", run = 'piper -- xlsx2csv "$1"' },
   { mime = "application/vnd.ms-excel", run = 'piper -- xlsx2csv "$1"' },
-  
+
   # --- FALLBACK PATH GLOB MATCHING ---
   { url = "*.docx", run = 'piper -- pandoc -t markdown "$1"' },
   { url = "*.xlsx", run = 'piper -- xlsx2csv "$1"' },
