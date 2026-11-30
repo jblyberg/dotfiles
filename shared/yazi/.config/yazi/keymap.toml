@@ -6,7 +6,8 @@ prepend_keymap = [
   { on = "<C-w>", run = 'shell -- dms ipc call wallpaper set "$0"', desc = "Set hovered file as wallpaper", for = "linux" },
   { on = "<S-down>", run = "arrow 15" },
   { on = "<S-up>", run = "arrow -15" },
-  { on = "<S-y>", run = "plugin wl-copy", for = "linux" },
+  # { on = "<S-y>", run = "plugin wl-copy", for = "linux" },
+  { on = "<S-y>", run = '''shell --orphan -- setsid -f sh -c 'wl-copy --type "$(file -b --mime-type "$1")" < "$1" >/dev/null 2>&1' _ %s1''', desc = "Copy hovered image to Wayland clipboard", for = "linux" },
   { on = "<S-y>", run = "plugin clippy-copy", for = "macos" },
   { on = "<S-p>", run = "plugin save-clipboard-to-file", desc = "Paste clipboard content to file and hover after created", for = "linux" },
   { on = "<S-p>", run = "plugin clippy-paste", desc = "Paste clipboard content to file and hover after created", for = "macos" },
@@ -21,6 +22,5 @@ prepend_keymap = [
   { on = [
     "f",
     "a",
-  ], run = "plugin fr rga", desc = "Search file by content (rga)" },
-
+    ], run = "plugin fr rga", desc = "Search file by content (rga)" },
 ]
