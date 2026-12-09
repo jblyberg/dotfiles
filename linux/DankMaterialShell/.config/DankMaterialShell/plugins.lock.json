@@ -11,7 +11,7 @@
     },
     "homeAssistantMonitor": {
       "repo": "https://github.com/xxyangyoulin/dms-plugin-hass",
-      "commit": "a2370721cdcb96dc37aaae21e32e84cbb4c7c1fa"
+      "commit": "0bd2f4cd96654d47686daa56d7edb71724b34164"
     },
     "keybindingCheatSheet": {
       "repo": "https://github.com/stvnwrgs/dms-keybindings-cheat-sheet.git",
