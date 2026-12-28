@@ -132,6 +132,23 @@
   }
 }
 
+/* Material Fox mixes its backgrounds from fixed grays and sets them on body too; these give it the palette's surfaces. */
+@media (-moz-pref("userChrome.theme-material")) {
+  :root, html, body {
+    --md-background-color-0: #dbe4e6;
+    --md-background-color-50: #ebf1f2;
+    --md-background-color-100: #f7fcfe;
+  }
+}
+
+@media (-moz-pref("userChrome.theme-material")) and (prefers-color-scheme: dark) {
+  :root, html, body {
+    --md-background-color-0: #0e1416;
+    --md-background-color-50: #1b2122;
+    --md-background-color-100: #252b2c;
+  }
+}
+
 /* idk if this even works, but the suggestion in the material updated readme bricks symbols no matter how many fallbacks I add */
 :root {
   font-family: system-ui, "Google Sans Flex", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji" !important;
