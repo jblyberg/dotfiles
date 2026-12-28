@@ -1,0 +1,12 @@
+[Unit]
+Description=OpenCode background service
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/opencode serve --service
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

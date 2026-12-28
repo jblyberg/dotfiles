@@ -14,11 +14,16 @@ window-rule {
 // Keeps Steam's pop-ups, chats, and notification toasts floating
 window-rule {
     match app-id="steam" title="^Notification$"
+    open-floating true
+}
+window-rule {
     match app-id="steam" title="^Steam - News"
+    open-floating true
+}
+window-rule {
     match app-id="steam" title=".*Friends List.*"
     open-floating true
 }
-
 window-rule {
     match app-id="steam" title=r#"^notificationtoasts_\d+_desktop$"#
     default-floating-position x=10 y=10 relative-to="bottom-right"
@@ -41,6 +46,11 @@ window-rule {
 
 window-rule {
     match app-id="Thunderbird"
+    exclude title="Write"
+    default-column-width { proportion 0.66667; }
+}
+
+window-rule {
     match app-id="eu.betterbird.Betterbird"
     exclude title="Write"
     default-column-width { proportion 0.66667; }
@@ -78,10 +88,15 @@ window-rule {
 }
 
 window-rule {
+    match app-id=r#"^zen$"# title=r#"^Extension$"#
+    open-floating true
+}
+
+window-rule {
     match app-id=r#"^org\.wezfurlong\.wezterm$"#
     match app-id="Alacritty"
     match app-id="zen"
-    match app-id="com.mitchellh.ghostty"
+    match app-id="ghostty"
     match app-id="kitty"
     match app-id=r#"^org\.gnome\."#
     draw-border-with-background false
@@ -114,7 +129,7 @@ window-rule {
 window-rule {
     match app-id=r#"^firefox$"#
     match app-id=r#"^zen$"#
-    match app-id=r#"^com\.mitchellh\.ghostty$"# title=r#"^startup-term$"#
+    match app-id=r#"^ghostty$"# title=r#"^startup-term$"#
     open-on-workspace "work"
 }
 
