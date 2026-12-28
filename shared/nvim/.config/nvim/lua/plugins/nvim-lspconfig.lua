@@ -1,5 +1,3 @@
-local neoconf = require("neoconf")
-
 -- LSP config
 return {
   {
@@ -21,7 +19,7 @@ return {
         },
 
         pico8_ls = {
-          filetypes = { "lua", "pico-8" },
+          filetypes = { "pico-8" },
         },
 
         stylelint_lsp = {
@@ -69,13 +67,13 @@ return {
       setup = {
         eslint = function(_, opts)
           -- Don't use flat config on vue projects for now
-          if neoconf.get("vue") then
+          if require("neoconf").get("vue") then
             opts.settings.useFlatConfig = false
           end
         end,
 
         pico8_ls = function(_, opts)
-          if neoconf.get("pico8") then
+          if not require("neoconf").get("pico8") then
             return false
           end
           return true
@@ -85,7 +83,7 @@ return {
           opts.filetypes = opts.filetypes or {}
 
           -- Hack to disable tailwind on projects that don't need it.
-          if neoconf.get("tailwind") then
+          if require("neoconf").get("tailwind") then
             vim.list_extend(opts.filetypes, vim.lsp.config.tailwindcss.filetypes)
 
             opts.filetypes = vim.tbl_filter(function(ft)

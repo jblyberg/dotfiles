@@ -4,7 +4,7 @@ return {
     vim.keymap.set({ 'n', 'v' }, '<leader>]', ':Gen<CR>')
 
     return {
-      model = "deepseek-coder-v2:16b",
+      model = "Qwen3.8-27B-IQ3_M:latest",
       host = "maquoit.home.blyberg.net",
       port = "11434",
       display_mode = "float",

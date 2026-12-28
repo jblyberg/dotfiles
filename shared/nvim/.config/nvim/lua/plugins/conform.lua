@@ -1,8 +1,6 @@
 return {
   "stevearc/conform.nvim",
   opts = function(_, opts)
-    require("conform").format({ async = true, lsp_fallback = true })
-
     opts.formatters_by_ft = {
       bash = { "beautysh" },
       cs = { "roslyn" },

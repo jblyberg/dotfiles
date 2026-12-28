@@ -21,9 +21,11 @@ for key, value in pairs(paths_to_check) do
 end
 
 -- check if server is already running in godot project path
-local is_server_running = vim.uv.fs_stat(godot_project_path .. '/godot.pipe')
+if is_godot_project then
+  local is_server_running = vim.uv.fs_stat(godot_project_path .. '/godot.pipe')
 
--- start server, if not already running
-if is_godot_project and not is_server_running then
-  vim.fn.serverstart(godot_project_path .. '/godot.pipe')
+  -- start server, if not already running
+  if not is_server_running then
+    vim.fn.serverstart(godot_project_path .. '/godot.pipe')
+  end
 end

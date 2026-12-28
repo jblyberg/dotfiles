@@ -3,21 +3,25 @@ return {
   event = { "BufReadPre", "BufNewFile" },
   opts = {
     set_highlights = true,
-    show_in_active_only = true,
-    handle = { blend = 0 },
-    handlers = { cursor = false },
-    excluded_filetypes = {
-      'NeoTree',
-      'NvimTree',
-      'TelescopePrompt',
-      'Trouble',
-      'alpha',
-      'lazy',
-      'noice',
-      'notify',
-      'prompt',
-      'qf',
-      'snacks_picker_list',
+    providers = { cursor = false },
+    exclude = {
+      filetypes = {
+        NvimTree = true,
+        NeoTree = true,
+        TelescopePrompt = true,
+        Trouble = true,
+        alpha = true,
+        lazy = true,
+        noice = true,
+        notify = true,
+        prompt = true,
+        qf = true,
+        snacks_picker_list = true,
+      },
+    },
+    scrollbar = {
+      visibility = "active",
+      thumb = { blend = 0 },
     },
   }
 }

@@ -59,7 +59,7 @@ opt.foldcolumn = "1"
 lazy_opt.snacks_animate = false
 
 -- spelling
-opt.spell = false
+-- opt.spell = false
 opt.spelllang = "en_us"
 
 -- Set a comfortable timeout for multi-key sequences
